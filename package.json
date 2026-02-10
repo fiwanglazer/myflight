@@ -1,0 +1,9 @@
+{
+  "name": "myflight",
+  "version": "0.5.0",
+  "private": true,
+  "description": "MyFlight - Tu copiloto narrativo para volar sin miedo",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
